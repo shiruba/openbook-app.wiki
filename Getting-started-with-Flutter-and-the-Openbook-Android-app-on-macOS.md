@@ -19,11 +19,11 @@ export ANDROID_SDK_ROOT="/usr/local/share/android-sdk"
 
 Install Android SDK contents:
 ```bash
-sdkmanager —install "tools"
-sdkmanager —install "platform-tools"
-sdkmanager —install "platforms;android-28"
-sdkmanager —install "sources;android-28"
-sdkmanager —install "build-tools;28.0.1"
+sdkmanager --install "tools"
+sdkmanager --install "platform-tools"
+sdkmanager --install "platforms;android-28"
+sdkmanager --install "sources;android-28"
+sdkmanager --install "build-tools;28.0.1"
 sdkmanager --install "system-images;android-28;google_apis_playstore;x86_64"
 ```
 
