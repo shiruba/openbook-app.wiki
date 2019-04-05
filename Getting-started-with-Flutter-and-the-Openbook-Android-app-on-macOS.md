@@ -45,7 +45,7 @@ flutter doctor
 
 Creates an Android emulator with the name "openbook", 1024MB of storage and the API level we installed before:
 ```bash
-avdmanager create avd -n openbook -k "system-images;android-28;google_apis_playstore;x86_64" -c 1024M
+avdmanager create avd -n openbook -k "system-images;android-28;google_apis_playstore;x86_64" -c 1024M -d pixel_xl
 ```
 
 Starts the emulator:
